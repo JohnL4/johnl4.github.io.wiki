@@ -1,0 +1,1 @@
+So, the idea is each wiki page is like a class:  highly cohesive, and only devoted to one topic.  If you're trying to cover multiple (sub-)topics, you should just make multiple little wiki pages.
