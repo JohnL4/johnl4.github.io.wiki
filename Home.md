@@ -8,5 +8,3 @@ A couple of links:
   - [[NonexistentWikiPage]]
   - [[Wiki Page With Spaces In Title]]
   - [[ObjectOrientedWikiPage]]s
-
-Conrad is the greatest.
