@@ -1,0 +1,1 @@
+You can make a wiki page w/spaces in the title, but I'm not sure I'm such a huge fan of that.  Seems to make it easier to get the page title wrong when you're trying to create links, since it'll encourage page title verbosity (which is normally good, I guess, but not so good if you're trying to make a highly-linked wiki).
