@@ -1,0 +1,3 @@
+Microsoft's web-sockets-with-graceful-fallback solution.
+
+[[http://signalr.net/]]
