@@ -1,6 +1,6 @@
 When I was a child, my grandfather the rocket scientist gave me a blank notebook (ring binder, 8 1/2" x 11") with the words "VADE MECUM" on the spine.  He told me it was for me to write down everything I learned, and he had several that he had filled up over his lifetime.  Internally, I scoffed, and I never used it (in fact, I think it's still sitting on my shelf in my mom's house, blank).
 
-But.  Here we are.  For years, I have maintained various [[http://orgmode.org/|org-mode]] files I have named "vademecum".  At some point, I may clean them up (e.g., delete passwords and proprietary info) or extract useful stuff from them and dump them somewhere like here, but for now, we're starting over.
+But.  Here we are.  For years, I have maintained various [[org-mode|http://orgmode.org/]] files I have named "vademecum".  At some point, I may clean them up (e.g., delete passwords and proprietary info) or extract useful stuff from them and dump them somewhere like here, but for now, we're starting over.
 
     * [[https://en.wiktionary.org/wiki/vade_mecum#Latin]]
 
