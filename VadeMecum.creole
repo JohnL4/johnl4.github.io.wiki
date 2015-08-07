@@ -4,6 +4,6 @@ But.  Here we are.  For years, I have maintained various [[org-mode|http://orgmo
 
     * [[https://en.wiktionary.org/wiki/vade_mecum#Latin]]
 
-    * CreoleMarkup -- The latest, greatest wiki markup language, and what I'm trying to use on this wiki.
+    * [[CreoleMarkup]] -- The latest, greatest wiki markup language, and what I'm trying to use on this wiki.
 
     * [[SignalR]] -- Microsoft's web-sockets-with-graceful-fallback solution
