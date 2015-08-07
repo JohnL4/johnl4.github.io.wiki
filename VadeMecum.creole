@@ -4,5 +4,5 @@ But.  Here we are.  For years, I have maintained various [org-mode](http://orgmo
 
     * [[https://en.wiktionary.org/wiki/vade_mecum#Latin]]
 
-    * SignalR
-    * CreoleMarkup
+    * [[SignalR]]
+    * [[CreoleMarkup]]
