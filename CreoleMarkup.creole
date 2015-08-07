@@ -1,1 +1,3 @@
 The latest, greatest wiki markup language, and what I'm trying to use on this wiki.
+
+[[http://www.wikicreole.org/]]
